@@ -684,8 +684,9 @@ def main():
         run_hetero_swipt_sweep(cfg, planners, args.outdir, seeds, slots)
     summary = aggregate_and_write(default_df, args.outdir, cfg, planners, topk, extra_meta={
         'benchmark_seeds': seeds, 'benchmark_slots': slots,
-        'slm_checkpoint': str(args.model_dir / 'scope_slm.pt'),
-        'slm_csi_checkpoint': str(retrain_ckpt) if retrain_ckpt.exists() else None,
+        'slm_checkpoint': str((args.model_dir / 'scope_slm.pt').relative_to(ROOT)),
+        'slm_csi_checkpoint': str((args.model_dir / 'scope_slm_csi.pt').relative_to(ROOT))
+        if retrain_ckpt.exists() else None,
     })
     print(summary.to_string(index=False))
 

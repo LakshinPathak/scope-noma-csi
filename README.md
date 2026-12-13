@@ -1,6 +1,6 @@
 # SCOPE-NOMA
 
-This repository contains the implementation and reproducibility package for:
+Research code for **SCOPE-NOMA** and the **imperfect / stale CSI** extension:
 
 **SCOPE-NOMA: Reconfiguration-Aware SWIPT-NOMA Optimization via Event-Triggered SLM Planning and Successive Convex Approximation**
 
@@ -129,6 +129,10 @@ python src/generate_report_artifacts.py
 
 The full script regenerates 3,000 SCA-labelled states, trains for 15 epochs, executes the full benchmark, runs the SCA diagnostics, and rebuilds the figures and tables.
 
+## Authorship and baselines
+
+Simulator, SCA kernel, SLM planner, benchmarks, and the CSI extension (`src/csi.py`, seed-paired aggregation, sweeps) are maintained in this repository. Comparison methods (Direct-SLM, Attn-SIC, Fitted-Q, CDP-SCA, Random-SCA, OMA-SWIPT, Exhaustive-SCA) are **reimplemented** for the same 8-user four-RB SWIPT-NOMA model; see `bib/references.bib` for related work. They are not vendored third-party repositories.
+
 ## Imperfect / delayed CSI extension
 
 Planners observe noisy and optionally delayed CSI (`csi_error_std_db`, `csi_staleness_slots` in `SimConfig`). The SCA stage and outage accounting use the true channel state. Raw slot records are written to `results/sweep_csi_*_raw.csv`. Seed-paired **mean ± std** summaries go to `results/plot_csi_error.csv` and `results/plot_csi_staleness.csv`. Figures 8–9 are produced when those CSVs exist.
@@ -157,4 +161,4 @@ run('matlab/plot_scope_noma_results.m')
 
 The MATLAB script reads the exact CSV files under `results/` and writes seven independent 600 dpi PNG files and seven vector PDF files under `figures_matlab_separate/`. Every figure contains its own legend. No plot has an in-plot title.
 
-MATLAB is not installed in the execution container used to generate this package. The supplied vector PDFs under `figures/` were rendered with matplotlib from the same result CSVs. The MATLAB script does not synthesize or alter any numerical result.
+The vector PDFs under `figures/` were rendered with matplotlib from the CSVs in `results/`. The MATLAB script reads the same CSVs and does not alter stored metrics.

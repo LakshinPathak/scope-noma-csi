@@ -10,3 +10,7 @@ build/
 .mypy_cache/
 .pytest_cache/
 *.tex
+.cursor/
+.agent/
+*.md.prompt
+SCOPE-NOMA-CSI-Claude-Paper-Prompt.md

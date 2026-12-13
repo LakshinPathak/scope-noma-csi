@@ -38,6 +38,6 @@
   "test_samples": 450,
   "benchmark_seeds": 3,
   "benchmark_slots": 80,
-  "slm_checkpoint": "/home/lakshin_pathak/Downloads/CSLM-main/SCOPE-NOMA-main/models/scope_slm.pt",
-  "slm_csi_checkpoint": "/home/lakshin_pathak/Downloads/CSLM-main/SCOPE-NOMA-main/models/scope_slm_csi.pt"
+  "slm_checkpoint": "models/scope_slm.pt",
+  "slm_csi_checkpoint": "models/scope_slm_csi.pt"
 }
