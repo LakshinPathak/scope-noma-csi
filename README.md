@@ -131,7 +131,7 @@ The full script regenerates 3,000 SCA-labelled states, trains for 15 epochs, exe
 
 ## Authorship and baselines
 
-Simulator, SCA kernel, SLM planner, benchmarks, and the CSI extension (`src/csi.py`, seed-paired aggregation, sweeps) are maintained in this repository. Comparison methods (Direct-SLM, Attn-SIC, Fitted-Q, CDP-SCA, Random-SCA, OMA-SWIPT, Exhaustive-SCA) are **reimplemented** for the same 8-user four-RB SWIPT-NOMA model; see `bib/references.bib` for related work. They are not vendored third-party repositories.
+Simulator, SCA kernel, SLM planner, benchmarks, and the CSI extension (`src/csi.py`, seed-paired aggregation, sweeps) are maintained in this repository. Comparison methods (Direct-SLM, Attn-SIC, Fitted-Q, CDP-SCA, Random-SCA, OMA-SWIPT, Exhaustive-SCA) are **reimplemented** for the same 8-user four-RB SWIPT-NOMA model. They are not vendored third-party repositories.
 
 ## Imperfect / delayed CSI extension
 
