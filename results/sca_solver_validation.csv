@@ -1,0 +1,16 @@
+metric,value
+attempted_orientation_cases,465.0
+feasible_orientation_cases,320.0
+mean_sca_iterations,3.915625
+median_sca_iterations,3.0
+p95_sca_iterations,10.0
+converged_within_tolerance_fraction,0.990625
+mean_abs_jit_vs_reference_utility_diff,8.6035636183944e-08
+max_abs_jit_vs_reference_utility_diff,5.503422988439866e-07
+pair_table_timing_states,240.0
+median_pair_table_ms,0.5999340000926168
+p95_pair_table_ms,0.8459299498781546
+dense_scan_cases,120.0
+mean_relative_gap_to_2001_point_dense_scan,2.1888626211744156e-05
+p95_relative_gap_to_2001_point_dense_scan,6.825394312726704e-05
+max_relative_gap_to_2001_point_dense_scan,0.0005529121510443431

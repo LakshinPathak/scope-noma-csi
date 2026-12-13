@@ -1,0 +1,11 @@
+{
+  "scope_invoked_median_ms": 12.672793000092497,
+  "scope_invoked_p95_ms": 19.889486101237704,
+  "scope_repair_all_slots": 0.16666666666666666,
+  "scope_repair_invoked_slots": 0.5714285714285714,
+  "slm_top1": 0.5688888888888889,
+  "slm_top3": 0.8577777777777778,
+  "slm_top5": 0.8911111111111111,
+  "slm_top10": 0.9422222222222222,
+  "slm_orientation_accuracy": 0.9972222222222222
+}

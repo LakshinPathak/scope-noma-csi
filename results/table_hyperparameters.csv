@@ -1,0 +1,22 @@
+Parameter,Value
+Users / RBs,8 / 4
+Total normalized power,12.00
+Pair power,3.00
+Noise power,1.00
+Residual SIC factor,0.030
+NOMA power fraction,"[0.52, 0.94]"
+SCA maximum iterations,16
+SCA power tolerance,1.0e-05
+SCA objective tolerance,1.0e-04
+PS ratio bounds,"[0.05, 0.98]"
+EH saturation / half-saturation,1.00 / 1.25
+Rate demands,"0.35, 0.50, 0.65, 0.80 bit/s/Hz"
+Energy demands,"0.08, 0.12, 0.16, 0.20 normalized units"
+Channel AR coefficient,0.97
+Top-M SLM candidates,5
+Reconfiguration penalty,0.35
+SLM parameters,"120,576"
+Training states,"3,000"
+Random seed,20260807
+CSI error std (dB),0.000
+CSI staleness (slots),0

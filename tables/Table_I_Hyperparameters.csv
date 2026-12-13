@@ -1,0 +1,29 @@
+Category,Parameter,Value,Role or unit
+Network,Users and resource blocks,"8 users, 4 RBs",Two users per NOMA group
+Network,Normalized total and per-RB power,12 and 3,Default operating point
+Network,Noise power,1,Noise-normalized effective channel
+Network,Residual SIC factor,0.03,Swept from 0 to 0.12
+SWIPT,NOMA first-decoded power share,"[0.52, 0.94]",Continuous SCA decision interval
+SWIPT,Information power-splitting ratio,"[0.05, 0.98]",Maximum feasible value set by the EH floor
+SWIPT,EH saturation and half-saturation,1 and 1.25,$E(z)=z/(z+1.25)$
+QoS,Rate targets,"0.35, 0.50, 0.65, 0.80",bit/s/Hz
+QoS,Energy targets,"0.08, 0.12, 0.16, 0.20",Normalized harvested energy
+SCA,Maximum iterations,16,Fixed directed SIC graph
+SCA,Power and objective tolerances,1e-05 and 1e-04,Termination tests
+SCA,Bisection iterations,36,Convex surrogate boundary solve
+Dynamics,AR coefficient and shock probability,0.97 and 0.04,Default trajectory
+Dynamics,Channel-change trigger,0.20,Maximum relative change before replanning
+Objective,Fairness weight,0.30,Weight on $\sum_k\log(R_k+10^{-6})$
+Objective,Outage penalty,6 per user,Applied identically to all methods
+Objective,Graph-change penalty,0.35,Reconfiguration-aware utility
+SLM,"Embedding, heads, layers, FF width","64, 4, 2, 256",Causal structured transformer
+SLM,Parameters,"120,576",Directed graph planner
+Training,States and split,"3,000 and 70/15/15","2,100/450/450 samples"
+Training,Optimizer,AdamW,SLM / Attn-SIC / Fitted-Q
+Training,Learning rates,$2\!\times\!10^{-3}$ / $10^{-3}$ / $8\!\times\!10^{-4}$,SLM / attention / fitted-Q
+Training,Batch and epochs,128 and 15,Best validation checkpoint retained
+Evaluation,Ranked candidate budget,Top 5,Repair only after candidate screening
+Evaluation,Default dynamic run,6 seeds x 160 slots,960 slots per method
+Evaluation,Static sweeps,100 common states,Per operating point
+Evaluation,Shock and mobility sweeps,6 seeds x 160 slots,"Per point, five points per sweep"
+Hardware,Execution platform,"5 CPU vCPUs, 5.9 GiB RAM",No GPU used

@@ -1,0 +1,8 @@
+Check,Result
+Feasible / attempted directed-pair cases,320 / 465
+Mean / median / P95 SCA iterations,3.92 / 3 / 10
+Converged within tolerance,99.06\%
+Mean / max JIT-reference utility difference,8.60e-08 / 5.50e-07
+Median / P95 28-pair SCA table time,0.600 / 0.846 ms
+Dense-scan validation cases,120
+"Mean / P95 / max gap to 2,001-point scan",0.0022\% / 0.0068\% / 0.0553\%
